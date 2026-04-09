@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComplexTable</title>
+    <style>
+        body {
+            padding: 50px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            font-family: 'Patua One', cursive;
+            font-size: 16px;
+            font-weight: 400;
+            color: #fff;
+            background-color: #d61b06;
+            border-color: white;
+        }
+
+        td {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 400;
+            color: #5f6062;
+            font-size: 13px;
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        table tr:hover {
+            background-color: rgb(241, 99, 99);
+        }
+
+        table tr:hover td {
+            color: white;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>THỜI KHÓA BIỂU</h2>
+    <table>
+        <tr>
+            <th rowspan=2> Thứ</th>
+            <th colspan="2">Hoạt động</th>
+        </tr>
+        <tr>
+            <th>Buổi sáng</th>
+            <th>Buổi chiều</th>
+        </tr>
+        <tr>
+            <td>Thứ Hai</td>
+            <td>Thể dục</td>
+            <td>HD trò chơi</td>
+        </tr>
+        <tr>
+            <td>Thứ Ba</td>
+            <td>Toán</td>
+            <td>Lý</td>
+        </tr>
+        <tr>
+            <td>Thứ Tư</td>
+            <td>Hoá</td>
+            <td>Sinh</td>
+        </tr>
+        <tr>
+            <td>Thứ Năm</td>
+            <td>Văn</td>
+            <td>Anh</td>
+        </tr>
+    </table>
+</body>
+
+</html>
